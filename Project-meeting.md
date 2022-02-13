@@ -1,3 +1,20 @@
 # 2022-02-09
 Attendance:  
-AAAAA
+1. Sihe Wan 2.Huange Cui 3.Xiaolu Zhao  4.Fangzheng Li  5.Tianya Wu  6.Yingying Xing  7. Bowen Xiao
+
+
+We discussed the requirements for the three deliverables of Project 2 with TA.  
+ 
+Group Product Backlog:  
+
+The team members reported their progress to the TA.
+
+We discuss the meaning of the 
+
+Group User Interface Mockups and Storyboard Sequences: 
+ 
+The team members reported their progress to the TA.
+
+Group Object-Oriented Analysis:  
+
+The team members reported their progress to the TA.
