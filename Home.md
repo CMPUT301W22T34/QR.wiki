@@ -13,8 +13,18 @@ Welcome to the QR project!
 |Yingying Xing|yxing1|
 |Bowen Xiao|bxiao|
 
-
-
+## Project Milestones
+* Part0  
+  * Group member selection
+  
+* Part1
+  * Project name selection and project planning
+  * Make a public git repository
+  
+* Part2
+  * UML diagram
+  * StoryBoard
+  * Backlog
 
 
 
