@@ -9,7 +9,9 @@ We discussed the requirements for the three deliverables of Project 2 with TA.
 
   * The team members reported their progress to the TA.
 
-  * We discuss the meaning of the 
+  * We discuss the meaning of the story point.
+  
+  * TA shows the Backlog example for the team members.
 
 * Group User Interface Mockups and Storyboard Sequences: 
  
