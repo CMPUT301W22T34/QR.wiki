@@ -17,6 +17,8 @@ We discussed the requirements for the three deliverables of Project 2 with TA.
  
   * The team members reported their progress to the TA.
 
+  * Asked questions for TA (If the profile page for player/others can be combined together, how to sign in by phone)
+
 * Group Object-Oriented Analysis:  
 
   * The team members reported their progress to the TA.
