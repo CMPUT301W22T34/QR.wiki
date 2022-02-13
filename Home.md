@@ -1,4 +1,5 @@
-# Home  
+# Introduction  
+
 Welcome to the QR project!
 
 
