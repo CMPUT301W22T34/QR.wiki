@@ -5,16 +5,16 @@ Attendance:
 
 We discussed the requirements for the three deliverables of Project 2 with TA.  
  
-Group Product Backlog:  
+* Group Product Backlog:  
 
-The team members reported their progress to the TA.
+  * The team members reported their progress to the TA.
 
-We discuss the meaning of the 
+  * We discuss the meaning of the 
 
-Group User Interface Mockups and Storyboard Sequences: 
+* Group User Interface Mockups and Storyboard Sequences: 
  
-The team members reported their progress to the TA.
+  * The team members reported their progress to the TA.
 
-Group Object-Oriented Analysis:  
+* Group Object-Oriented Analysis:  
 
-The team members reported their progress to the TA.
+  * The team members reported their progress to the TA.
