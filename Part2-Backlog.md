@@ -2,7 +2,7 @@
 * Story point will be represented by 1,2,3,4,5(hours).
 * Risk will be represented by low, medium, and high.
 * We assigned work to the group members through discussion.
-* The assignment of Story point and Risk is done through group discussions.
+* The assignment of Story point and Risk is done through discussions.
 # Issues List (with Link)
 ## Page Index
 * [Index](https://github.com/CMPUT301W22T34/QR/issues?page=2&q=is%3Aissue+is%3Aopen)
