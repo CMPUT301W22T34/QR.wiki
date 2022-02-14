@@ -1,0 +1,143 @@
+# Brief Introduction
+* Story point will be represented by 1,2,3,4,5(hours).
+* Risk will be represented by low, medium, and high.
+* We assigned work to the group members through discussion.
+* The assignment of Story point and Risk is done through group discussions.
+# Issues List (with Link)
+## Player
+
+* [US 01.01.01](https://github.com/CMPUT301W22T34/QR/issues/10)
+
+>As a player, I want to add new QR codes to my account.
+
+* [US 01.02.01](https://github.com/CMPUT301W22T34/QR/issues/11) 
+
+>As a player, I want to see what QR codes I have added to my account.
+
+* [US 01.0X.01](https://github.com/CMPUT301W22T34/QR/issues/12)
+
+>As a player, I want to remove QR codes from my account.
+
+* [US 01.0X.01](https://github.com/CMPUT301W22T34/QR/issues/13)
+
+>As a player, I want to see my highest and lowest scoring QR codes.
+
+* [US 01.0X.01](https://github.com/CMPUT301W22T34/QR/issues/14)
+
+>As a player, I want to see the sum of scores of QR codes that I have scanned.
+
+* [US 01.0X.01](https://github.com/CMPUT301W22T34/QR/issues/15)
+
+>As a player, I want to see the total number of QR codes that I have scanned.
+
+* [US 01.0X.01](https://github.com/CMPUT301W22T34/QR/issues/16)
+
+>As a player, I want to see other player’s profiles
+
+## Game QR Codes
+
+* [US 02.0X.01](https://github.com/CMPUT301W22T34/QR/issues/17)
+
+>As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
+
+* [US 02.0X.01](https://github.com/CMPUT301W22T34/QR/issues/18)
+
+>As a player, I want to be able to comment on QR codes.
+
+* [US 02.0X.01](https://github.com/CMPUT301W22T34/QR/issues/19)
+
+>As a player, I want to be able to browse QR codes that I own.
+
+* [US 02.0X.01](https://github.com/CMPUT301W22T34/QR/issues/20)
+
+>As a player, I want to be able to browse QR codes that other players have scanned.
+
+* [US 02.0X.01](https://github.com/CMPUT301W22T34/QR/issues/21)
+
+>As a player, I want to see that other players have scanned the same QR code.
+
+
+## Player QR Codes
+
+* [US 03.0X.01](https://github.com/CMPUT301W22T34/QR/issues/22)
+
+>As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
+
+* [US 03.0X.01](https://github.com/CMPUT301W22T34/QR/issues/23)
+
+>As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
+
+
+## Player profile
+
+* [US 04.01.01](https://github.com/CMPUT301W22T34/QR/issues/24)
+
+>As a player, I want a profile with a unique username and my contact information.
+
+* [US 04.0X.01](https://github.com/CMPUT301W22T34/QR/issues/25) 
+
+>As a player, I do not want to log into my application using a username and password as my device can identify me.
+
+
+## Searching
+
+* [US 05.01.01](https://github.com/CMPUT301W22T34/QR/issues/26)
+
+>As a player, I want to search for other players by username.
+
+* [US 05.0X.01](https://github.com/CMPUT301W22T34/QR/issues/27)
+
+>As a player, I want to search for nearby QR codes by using geolocation.
+
+
+## Location
+
+* [US 06.01.01](https://github.com/CMPUT301W22T34/QR/issues/28)
+
+>As a player, I want to see a map of geo-locations of nearby QR codes.
+
+
+## Scoring
+
+* [US 07.0X.01](https://github.com/CMPUT301W22T34/QR/issues/29)
+
+>As a player, I want to see game-wide high scores of all players.
+
+* [US 07.0X.01](https://github.com/CMPUT301W22T34/QR/issues/30)
+
+>As a player, I want an estimate of my ranking for the highest scoring unique QR code.
+
+* [US 07.0X.01](https://github.com/CMPUT301W22T34/QR/issues/31)
+
+>As a player, I want an estimate of my ranking for the total number of QR codes scanned.
+
+* [US 07.0X.01](https://github.com/CMPUT301W22T34/QR/issues/32)
+
+>As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.
+
+
+## Privacy
+
+* [US 08.0X.01](https://github.com/CMPUT301W22T34/QR/issues/33)
+
+>As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
+
+* [US 08.0X.01](https://github.com/CMPUT301W22T34/QR/issues/34)
+
+>As a player, I want to be able to decline recording geolocation for privacy reasons.
+
+
+## Owner
+
+* [US 09.0X.01](https://github.com/CMPUT301W22T34/QR/issues/35)
+
+>As an owner, I don’t want to store big images online.
+
+* [US 09.0X.01](https://github.com/CMPUT301W22T34/QR/issues/36)
+
+>As an owner, I want to be able to delete QR codes that are bad or malicious.
+
+* [US 09.0X.01](https://github.com/CMPUT301W22T34/QR/issues/37)
+
+>As an owner, I want to be able to delete players.
+
