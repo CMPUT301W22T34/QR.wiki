@@ -61,7 +61,7 @@
 
 ## Player QR Codes
 
-* [US 03.0X.01](https://github.com/CMPUT301W22T34/QR/issues/22)
+* [US 03.01.01](https://github.com/CMPUT301W22T34/QR/issues/22)
 
 >As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
 
