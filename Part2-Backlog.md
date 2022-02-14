@@ -1,5 +1,5 @@
 # Brief Introduction
-* Story point will be represented by 1,2,3,4,5,etc(hours).
+* Story point will be represented by 1,2,3,4,5,6，etc(hours).
 * Risk will be represented by low, medium, and high.
 * We assigned work to the group members through discussion.
 * The assignment of Story point and Risk is done through discussions.
