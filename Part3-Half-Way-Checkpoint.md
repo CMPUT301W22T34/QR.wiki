@@ -39,6 +39,8 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to add new QR codes to my account.
 
+>Bowen Xiao
+
 
 * [US 01.02.01](https://github.com/CMPUT301W22T34/QR/issues/11) 
 
@@ -72,6 +74,8 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 01.07.01](https://github.com/CMPUT301W22T34/QR/issues/16)
 
 >As a player, I want to see other player’s profiles
+
+>Bowen Xiao
 
 ## Game QR Codes
 
@@ -115,12 +119,17 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I do not want to log into my application using a username and password as my device can identify me.
 
+>Bowen Xiao
+
+
 
 ## Searching
 
 * [US 05.01.01](https://github.com/CMPUT301W22T34/QR/issues/26)
 
 >As a player, I want to search for other players by username.
+
+>Bowen Xiao
 
 * [US 05.02.01](https://github.com/CMPUT301W22T34/QR/issues/27)
 
