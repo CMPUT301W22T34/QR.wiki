@@ -141,6 +141,8 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to search for nearby QR codes by using geolocation.
 
+>Sihe Wan(still in progress)
+
 
 ## Location
 
