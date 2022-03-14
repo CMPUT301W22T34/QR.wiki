@@ -38,6 +38,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 01.01.01](https://github.com/CMPUT301W22T34/QR/issues/10)
 
 >As a player, I want to add new QR codes to my account.
+>
 
 * [US 01.02.01](https://github.com/CMPUT301W22T34/QR/issues/11) 
 
@@ -73,15 +74,11 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to be able to comment on QR codes.
 
-* [US 02.03.01](https://github.com/CMPUT301W22T34/QR/issues/19)
-
->As a player, I want to be able to browse QR codes that I own.
-
-* [US 02.04.01](https://github.com/CMPUT301W22T34/QR/issues/20)
+* [US 02.03.01](https://github.com/CMPUT301W22T34/QR/issues/20)
 
 >As a player, I want to be able to browse QR codes that other players have scanned.
 
-* [US 02.05.01](https://github.com/CMPUT301W22T34/QR/issues/21)
+* [US 02.04.01](https://github.com/CMPUT301W22T34/QR/issues/21)
 
 >As a player, I want to see that other players have scanned the same QR code.
 
