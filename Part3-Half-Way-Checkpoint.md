@@ -51,7 +51,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 >As a player, I want to remove QR codes from my account.
 
 
->Xiaolu Zhao, Huange Cui
+>Xiaolu Zhao, Huange Cui, Sihe Wan
 
 * [US 01.04.01](https://github.com/CMPUT301W22T34/QR/issues/13)
 
