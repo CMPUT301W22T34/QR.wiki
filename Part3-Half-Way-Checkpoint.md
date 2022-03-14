@@ -38,7 +38,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 01.01.01](https://github.com/CMPUT301W22T34/QR/issues/10)
 
 >As a player, I want to add new QR codes to my account.
->Bowen Xiao
+
 
 * [US 01.02.01](https://github.com/CMPUT301W22T34/QR/issues/11) 
 
