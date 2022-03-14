@@ -59,6 +59,8 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to see my highest and lowest scoring QR codes.
 
+>Sihe Wan(Still in progress)
+
 * [US 01.05.01](https://github.com/CMPUT301W22T34/QR/issues/14)
 
 >As a player, I want to see the sum of scores of QR codes that I have scanned.
@@ -102,9 +104,13 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
 
+>Tianya Wu(still in progress)
+
 * [US 03.02.01](https://github.com/CMPUT301W22T34/QR/issues/23)
 
 >As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
+
+>Tianya Wu（still in progress)
 
 
 ## Player profile
@@ -142,6 +148,8 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to see a map of geo-locations of nearby QR codes.
 
+>Sihe Wan(still in progress)
+
 
 ## Scoring
 
@@ -149,17 +157,25 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to see game-wide high scores of all players.
 
+>Yingying Xing
+
 * [US 07.02.01](https://github.com/CMPUT301W22T34/QR/issues/30)
 
 >As a player, I want an estimate of my ranking for the highest scoring unique QR code.
+
+>Yingying Xing
 
 * [US 07.03.01](https://github.com/CMPUT301W22T34/QR/issues/31)
 
 >As a player, I want an estimate of my ranking for the total number of QR codes scanned.
 
+>Yingying Xing
+
 * [US 07.04.01](https://github.com/CMPUT301W22T34/QR/issues/32)
 
 >As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.
+
+>Yingying Xing
 
 
 ## Privacy
@@ -183,7 +199,11 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As an owner, I want to be able to delete QR codes that are bad or malicious.
 
+>Yingying Xing
+
 * [US 09.03.01](https://github.com/CMPUT301W22T34/QR/issues/37)
 
 >As an owner, I want to be able to delete players.
+
+>Yingying Xing
 
