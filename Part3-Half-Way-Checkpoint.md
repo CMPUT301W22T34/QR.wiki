@@ -187,12 +187,12 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 08.01.01](https://github.com/CMPUT301W22T34/QR/issues/33)
 
 >As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
->>Yingying Xing
+>Yingying Xing(still in progress)
 
 * [US 08.02.01](https://github.com/CMPUT301W22T34/QR/issues/34)
 
 >As a player, I want to be able to decline recording geolocation for privacy reasons.
->>Yingying Xing
+>Yingying Xing(still in progress)
 
 
 
@@ -201,7 +201,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 09.01.01](https://github.com/CMPUT301W22T34/QR/issues/35)
 
 >As an owner, I don’t want to store big images online.
->>Yingying Xing (still in progress)
+>Yingying Xing (still in progress)
 
 * [US 09.02.01](https://github.com/CMPUT301W22T34/QR/issues/36)
 
