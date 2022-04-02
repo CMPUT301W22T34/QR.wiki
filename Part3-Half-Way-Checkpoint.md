@@ -52,14 +52,13 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to remove QR codes from my account.
 
-
 >Xiaolu Zhao, Huange Cui, Sihe Wan
 
 * [US 01.04.01](https://github.com/CMPUT301W22T34/QR/issues/13)
 
 >As a player, I want to see my highest and lowest scoring QR codes.
 
->Sihe Wan(Still in progress)
+>Sihe Wan
 
 * [US 01.05.01](https://github.com/CMPUT301W22T34/QR/issues/14)
 
@@ -90,6 +89,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 02.02.01](https://github.com/CMPUT301W22T34/QR/issues/18)
 
 >As a player, I want to be able to comment on QR codes.
+>Bowen Xiao
 
 * [US 02.03.01](https://github.com/CMPUT301W22T34/QR/issues/20)
 
@@ -106,13 +106,13 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
 
->Tianya Wu(still in progress)
+>Yingying Xing
 
 * [US 03.02.01](https://github.com/CMPUT301W22T34/QR/issues/23)
 
 >As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
 
->Tianya Wu（still in progress)
+>Yingying Xing
 
 
 ## Player profile
@@ -143,7 +143,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to search for nearby QR codes by using geolocation.
 
->Sihe Wan(still in progress)
+>Sihe Wan
 
 
 ## Location
@@ -152,8 +152,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to see a map of geo-locations of nearby QR codes.
 
->Sihe Wan(still in progress)
-
+>Sihe Wan
 
 ## Scoring
 
@@ -187,12 +186,12 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 08.01.01](https://github.com/CMPUT301W22T34/QR/issues/33)
 
 >As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
->Yingying Xing(still in progress)
+>Yingying Xing
 
 * [US 08.02.01](https://github.com/CMPUT301W22T34/QR/issues/34)
 
 >As a player, I want to be able to decline recording geolocation for privacy reasons.
->Yingying Xing(still in progress)
+>Yingying Xing
 
 
 
@@ -201,7 +200,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 09.01.01](https://github.com/CMPUT301W22T34/QR/issues/35)
 
 >As an owner, I don’t want to store big images online.
->Yingying Xing (still in progress)
+>Yingying Xing 
 
 * [US 09.02.01](https://github.com/CMPUT301W22T34/QR/issues/36)
 
