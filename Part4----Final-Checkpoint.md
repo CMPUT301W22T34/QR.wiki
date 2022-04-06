@@ -84,7 +84,7 @@ Regular and consistent use of GitHub by all team members to share files for the 
 
 >As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 
->Fangzheng Li(In progress)
+> For geo : Huange Cui, Xiaolu Zhao, Sihe Wan. For photo Bowen Xiao, Xing Yingying, Huange Cui, Xiaolu Zhao, Sihe Wan.
 
 * [US 02.02.01](https://github.com/CMPUT301W22T34/QR/issues/18)
 
