@@ -94,10 +94,12 @@ Regular and consistent use of GitHub by all team members to share files for the 
 * [US 02.03.01](https://github.com/CMPUT301W22T34/QR/issues/20)
 
 >As a player, I want to be able to browse QR codes that other players have scanned.
+> Huange Cui, Xiaolu Zhao. Sihe Wan
 
 * [US 02.04.01](https://github.com/CMPUT301W22T34/QR/issues/21)
 
 >As a player, I want to see that other players have scanned the same QR code.
+> Huange Cui, Xiaolu Zhao. Sihe Wan
 
 
 ## Player QR Codes
