@@ -24,7 +24,7 @@ We discussed the requirements for the three deliverables of Project 2 with TA.
   * The team members reported their progress to the TA.
 
 
-# 2022-04-06
+# 2022-04-05
 Attendance:  
 1. Sihe Wan 2.Huange Cui 3.Xiaolu Zhao  4.Fangzheng Li  5.Tianya Wu  6.Yingying Xing  7. Bowen Xiao
 
